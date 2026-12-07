@@ -1,0 +1,133 @@
+{
+ "full_duration": 68.757542,
+ "sentence_sum_raw": 72.59849799999999,
+ "scale": 0.9470931753987528,
+ "sentences": [
+  {
+   "sentence": "In Cleveland, a white cloud poured from a gas tank, flowed through the streets, and set the sewers on fire.",
+   "start": 0.0,
+   "end": 4.73,
+   "duration": 4.73,
+   "words": 20
+  },
+  {
+   "sentence": "It was the twentieth of October, nineteen forty-four, at the East Ohio Gas Company's plant near Lake Erie.",
+   "start": 4.73,
+   "end": 9.825,
+   "duration": 5.095,
+   "words": 18
+  },
+  {
+   "sentence": "For winter and war industries, the company chilled natural gas into a liquid, shrinking it to a fraction of its size.",
+   "start": 9.825,
+   "end": 15.454,
+   "duration": 5.628,
+   "words": 21
+  },
+  {
+   "sentence": "Three round tanks held it, but newer Tank Number Four used wartime steel with too little nickel for such deep cold.",
+   "start": 15.454,
+   "end": 20.661,
+   "duration": 5.207,
+   "words": 21
+  },
+  {
+   "sentence": "At half past two, white vapour leaked from a seam.",
+   "start": 20.661,
+   "end": 23.736,
+   "duration": 3.075,
+   "words": 10
+  },
+  {
+   "sentence": "Heavier than air, the cold vapour did not rise.",
+   "start": 23.736,
+   "end": 26.221,
+   "duration": 2.485,
+   "words": 9
+  },
+  {
+   "sentence": "It flowed.",
+   "start": 26.221,
+   "end": 27.191,
+   "duration": 0.97,
+   "words": 2
+  },
+  {
+   "sentence": "It ran along gutters, dropped through catch basins, and filled sewers beneath homes and factories.",
+   "start": 27.191,
+   "end": 31.697,
+   "duration": 4.506,
+   "words": 15
+  },
+  {
+   "sentence": "Ten minutes later it ignited.",
+   "start": 31.697,
+   "end": 33.481,
+   "duration": 1.784,
+   "words": 5
+  },
+  {
+   "sentence": "Fire erupted from the streets, manhole covers flew skyward, and twenty minutes later a second tank exploded.",
+   "start": 33.481,
+   "end": 38.744,
+   "duration": 5.264,
+   "words": 17
+  },
+  {
+   "sentence": "Luckily, firefighters converged from across the city, and thousands were evacuated.",
+   "start": 38.744,
+   "end": 42.436,
+   "duration": 3.692,
+   "words": 11
+  },
+  {
+   "sentence": "Unluckily, one hundred and thirty people died, hundreds were injured, and seventy-nine homes were destroyed.",
+   "start": 42.436,
+   "end": 47.475,
+   "duration": 5.039,
+   "words": 15
+  },
+  {
+   "sentence": "Think of dry ice in a sink.",
+   "start": 47.475,
+   "end": 49.259,
+   "duration": 1.784,
+   "words": 7
+  },
+  {
+   "sentence": "Its fog spills over the edge and pools where you cannot see it.",
+   "start": 49.259,
+   "end": 52.699,
+   "duration": 3.439,
+   "words": 13
+  },
+  {
+   "sentence": "Investigators pointed to brittle steel, tanks too close to homes, and no adequate dike to hold a spill.",
+   "start": 52.699,
+   "end": 57.681,
+   "duration": 4.983,
+   "words": 18
+  },
+  {
+   "sentence": "So liquefied gas storage was rebuilt around tougher steel, containment walls, and distance from neighbourhoods.",
+   "start": 57.681,
+   "end": 62.889,
+   "duration": 5.207,
+   "words": 15
+  },
+  {
+   "sentence": "It looked like harmless fog.",
+   "start": 62.889,
+   "end": 64.757,
+   "duration": 1.868,
+   "words": 5
+  },
+  {
+   "sentence": "Cleveland learned cold gas flows like a river, and a city must plan for where it will go.",
+   "start": 64.757,
+   "end": 68.758,
+   "duration": 4.001,
+   "words": 18
+  }
+ ]
+}

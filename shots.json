@@ -1,0 +1,61 @@
+{
+ "duration_s": 68.758,
+ "flash": [
+  142,
+  146
+ ],
+ "fps": 30,
+ "note": "1 hook vapour+sewer fire golden, 2 plant/lake setting, 3 LNG shrink, 4 Tank Four crack, 5 vapour gutter/sewer flow, 6 ignite+second tank, 7 firefighters/memorial, 8 dry-ice sink, 9 investigators/dike model, 10 rebuilt dike memorial golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 142
+  },
+  {
+   "id": 2,
+   "a": 142,
+   "b": 295
+  },
+  {
+   "id": 3,
+   "a": 295,
+   "b": 464
+  },
+  {
+   "id": 4,
+   "a": 464,
+   "b": 620
+  },
+  {
+   "id": 5,
+   "a": 620,
+   "b": 816
+  },
+  {
+   "id": 6,
+   "a": 816,
+   "b": 1162
+  },
+  {
+   "id": 7,
+   "a": 1162,
+   "b": 1424
+  },
+  {
+   "id": 8,
+   "a": 1424,
+   "b": 1581
+  },
+  {
+   "id": 9,
+   "a": 1581,
+   "b": 1730
+  },
+  {
+   "id": 10,
+   "a": 1730,
+   "b": 2063
+  }
+ ]
+}

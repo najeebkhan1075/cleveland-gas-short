@@ -1,0 +1,1202 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.11
+ },
+ {
+  "word": "Cleveland,",
+  "start": 0.15,
+  "end": 0.555
+ },
+ {
+  "word": "a",
+  "start": 0.595,
+  "end": 0.668
+ },
+ {
+  "word": "white",
+  "start": 0.708,
+  "end": 0.929
+ },
+ {
+  "word": "cloud",
+  "start": 0.969,
+  "end": 1.189
+ },
+ {
+  "word": "poured",
+  "start": 1.229,
+  "end": 1.487
+ },
+ {
+  "word": "from",
+  "start": 1.527,
+  "end": 1.71
+ },
+ {
+  "word": "a",
+  "start": 1.75,
+  "end": 1.824
+ },
+ {
+  "word": "gas",
+  "start": 1.864,
+  "end": 2.011
+ },
+ {
+  "word": "tank,",
+  "start": 2.051,
+  "end": 2.272
+ },
+ {
+  "word": "flowed",
+  "start": 2.312,
+  "end": 2.569
+ },
+ {
+  "word": "through",
+  "start": 2.609,
+  "end": 2.903
+ },
+ {
+  "word": "the",
+  "start": 2.943,
+  "end": 3.09
+ },
+ {
+  "word": "streets,",
+  "start": 3.13,
+  "end": 3.461
+ },
+ {
+  "word": "and",
+  "start": 3.501,
+  "end": 3.648
+ },
+ {
+  "word": "set",
+  "start": 3.688,
+  "end": 3.835
+ },
+ {
+  "word": "the",
+  "start": 3.875,
+  "end": 4.022
+ },
+ {
+  "word": "sewers",
+  "start": 4.062,
+  "end": 4.319
+ },
+ {
+  "word": "on",
+  "start": 4.359,
+  "end": 4.47
+ },
+ {
+  "word": "fire.",
+  "start": 4.51,
+  "end": 4.73
+ },
+ {
+  "word": "It",
+  "start": 4.73,
+  "end": 4.854
+ },
+ {
+  "word": "was",
+  "start": 4.894,
+  "end": 5.059
+ },
+ {
+  "word": "the",
+  "start": 5.099,
+  "end": 5.264
+ },
+ {
+  "word": "twentieth",
+  "start": 5.304,
+  "end": 5.717
+ },
+ {
+  "word": "of",
+  "start": 5.757,
+  "end": 5.881
+ },
+ {
+  "word": "October,",
+  "start": 5.921,
+  "end": 6.292
+ },
+ {
+  "word": "nineteen",
+  "start": 6.332,
+  "end": 6.703
+ },
+ {
+  "word": "forty-four,",
+  "start": 6.743,
+  "end": 7.239
+ },
+ {
+  "word": "at",
+  "start": 7.279,
+  "end": 7.402
+ },
+ {
+  "word": "the",
+  "start": 7.442,
+  "end": 7.607
+ },
+ {
+  "word": "East",
+  "start": 7.647,
+  "end": 7.854
+ },
+ {
+  "word": "Ohio",
+  "start": 7.894,
+  "end": 8.1
+ },
+ {
+  "word": "Gas",
+  "start": 8.14,
+  "end": 8.305
+ },
+ {
+  "word": "Company's",
+  "start": 8.345,
+  "end": 8.758
+ },
+ {
+  "word": "plant",
+  "start": 8.798,
+  "end": 9.045
+ },
+ {
+  "word": "near",
+  "start": 9.085,
+  "end": 9.292
+ },
+ {
+  "word": "Lake",
+  "start": 9.332,
+  "end": 9.538
+ },
+ {
+  "word": "Erie.",
+  "start": 9.578,
+  "end": 9.825
+ },
+ {
+  "word": "For",
+  "start": 9.825,
+  "end": 9.989
+ },
+ {
+  "word": "winter",
+  "start": 10.029,
+  "end": 10.316
+ },
+ {
+  "word": "and",
+  "start": 10.356,
+  "end": 10.519
+ },
+ {
+  "word": "war",
+  "start": 10.559,
+  "end": 10.723
+ },
+ {
+  "word": "industries,",
+  "start": 10.763,
+  "end": 11.254
+ },
+ {
+  "word": "the",
+  "start": 11.294,
+  "end": 11.458
+ },
+ {
+  "word": "company",
+  "start": 11.498,
+  "end": 11.825
+ },
+ {
+  "word": "chilled",
+  "start": 11.865,
+  "end": 12.192
+ },
+ {
+  "word": "natural",
+  "start": 12.232,
+  "end": 12.56
+ },
+ {
+  "word": "gas",
+  "start": 12.6,
+  "end": 12.763
+ },
+ {
+  "word": "into",
+  "start": 12.803,
+  "end": 13.008
+ },
+ {
+  "word": "a",
+  "start": 13.048,
+  "end": 13.13
+ },
+ {
+  "word": "liquid,",
+  "start": 13.17,
+  "end": 13.497
+ },
+ {
+  "word": "shrinking",
+  "start": 13.537,
+  "end": 13.946
+ },
+ {
+  "word": "it",
+  "start": 13.986,
+  "end": 14.109
+ },
+ {
+  "word": "to",
+  "start": 14.149,
+  "end": 14.272
+ },
+ {
+  "word": "a",
+  "start": 14.312,
+  "end": 14.394
+ },
+ {
+  "word": "fraction",
+  "start": 14.434,
+  "end": 14.802
+ },
+ {
+  "word": "of",
+  "start": 14.842,
+  "end": 14.965
+ },
+ {
+  "word": "its",
+  "start": 15.005,
+  "end": 15.168
+ },
+ {
+  "word": "size.",
+  "start": 15.208,
+  "end": 15.454
+ },
+ {
+  "word": "Three",
+  "start": 15.454,
+  "end": 15.682
+ },
+ {
+  "word": "round",
+  "start": 15.722,
+  "end": 15.95
+ },
+ {
+  "word": "tanks",
+  "start": 15.99,
+  "end": 16.218
+ },
+ {
+  "word": "held",
+  "start": 16.258,
+  "end": 16.448
+ },
+ {
+  "word": "it,",
+  "start": 16.488,
+  "end": 16.64
+ },
+ {
+  "word": "but",
+  "start": 16.68,
+  "end": 16.832
+ },
+ {
+  "word": "newer",
+  "start": 16.872,
+  "end": 17.1
+ },
+ {
+  "word": "Tank",
+  "start": 17.14,
+  "end": 17.33
+ },
+ {
+  "word": "Number",
+  "start": 17.37,
+  "end": 17.635
+ },
+ {
+  "word": "Four",
+  "start": 17.675,
+  "end": 17.865
+ },
+ {
+  "word": "used",
+  "start": 17.905,
+  "end": 18.095
+ },
+ {
+  "word": "wartime",
+  "start": 18.135,
+  "end": 18.439
+ },
+ {
+  "word": "steel",
+  "start": 18.479,
+  "end": 18.707
+ },
+ {
+  "word": "with",
+  "start": 18.747,
+  "end": 18.937
+ },
+ {
+  "word": "too",
+  "start": 18.977,
+  "end": 19.129
+ },
+ {
+  "word": "little",
+  "start": 19.169,
+  "end": 19.435
+ },
+ {
+  "word": "nickel",
+  "start": 19.475,
+  "end": 19.741
+ },
+ {
+  "word": "for",
+  "start": 19.781,
+  "end": 19.933
+ },
+ {
+  "word": "such",
+  "start": 19.973,
+  "end": 20.163
+ },
+ {
+  "word": "deep",
+  "start": 20.203,
+  "end": 20.393
+ },
+ {
+  "word": "cold.",
+  "start": 20.433,
+  "end": 20.661
+ },
+ {
+  "word": "At",
+  "start": 20.661,
+  "end": 20.821
+ },
+ {
+  "word": "half",
+  "start": 20.861,
+  "end": 21.127
+ },
+ {
+  "word": "past",
+  "start": 21.167,
+  "end": 21.433
+ },
+ {
+  "word": "two,",
+  "start": 21.473,
+  "end": 21.739
+ },
+ {
+  "word": "white",
+  "start": 21.779,
+  "end": 22.099
+ },
+ {
+  "word": "vapour",
+  "start": 22.139,
+  "end": 22.511
+ },
+ {
+  "word": "leaked",
+  "start": 22.551,
+  "end": 22.924
+ },
+ {
+  "word": "from",
+  "start": 22.964,
+  "end": 23.23
+ },
+ {
+  "word": "a",
+  "start": 23.27,
+  "end": 23.376
+ },
+ {
+  "word": "seam.",
+  "start": 23.416,
+  "end": 23.736
+ },
+ {
+  "word": "Heavier",
+  "start": 23.736,
+  "end": 24.097
+ },
+ {
+  "word": "than",
+  "start": 24.137,
+  "end": 24.362
+ },
+ {
+  "word": "air,",
+  "start": 24.402,
+  "end": 24.628
+ },
+ {
+  "word": "the",
+  "start": 24.668,
+  "end": 24.848
+ },
+ {
+  "word": "cold",
+  "start": 24.888,
+  "end": 25.114
+ },
+ {
+  "word": "vapour",
+  "start": 25.154,
+  "end": 25.47
+ },
+ {
+  "word": "did",
+  "start": 25.51,
+  "end": 25.69
+ },
+ {
+  "word": "not",
+  "start": 25.73,
+  "end": 25.91
+ },
+ {
+  "word": "rise.",
+  "start": 25.95,
+  "end": 26.221
+ },
+ {
+  "word": "It",
+  "start": 26.221,
+  "end": 26.475
+ },
+ {
+  "word": "flowed.",
+  "start": 26.515,
+  "end": 27.191
+ },
+ {
+  "word": "It",
+  "start": 27.191,
+  "end": 27.311
+ },
+ {
+  "word": "ran",
+  "start": 27.351,
+  "end": 27.51
+ },
+ {
+  "word": "along",
+  "start": 27.55,
+  "end": 27.789
+ },
+ {
+  "word": "gutters,",
+  "start": 27.829,
+  "end": 28.188
+ },
+ {
+  "word": "dropped",
+  "start": 28.228,
+  "end": 28.547
+ },
+ {
+  "word": "through",
+  "start": 28.587,
+  "end": 28.906
+ },
+ {
+  "word": "catch",
+  "start": 28.946,
+  "end": 29.185
+ },
+ {
+  "word": "basins,",
+  "start": 29.225,
+  "end": 29.544
+ },
+ {
+  "word": "and",
+  "start": 29.584,
+  "end": 29.743
+ },
+ {
+  "word": "filled",
+  "start": 29.783,
+  "end": 30.062
+ },
+ {
+  "word": "sewers",
+  "start": 30.102,
+  "end": 30.381
+ },
+ {
+  "word": "beneath",
+  "start": 30.421,
+  "end": 30.74
+ },
+ {
+  "word": "homes",
+  "start": 30.78,
+  "end": 31.019
+ },
+ {
+  "word": "and",
+  "start": 31.059,
+  "end": 31.219
+ },
+ {
+  "word": "factories.",
+  "start": 31.259,
+  "end": 31.697
+ },
+ {
+  "word": "Ten",
+  "start": 31.697,
+  "end": 31.914
+ },
+ {
+  "word": "minutes",
+  "start": 31.954,
+  "end": 32.387
+ },
+ {
+  "word": "later",
+  "start": 32.427,
+  "end": 32.751
+ },
+ {
+  "word": "it",
+  "start": 32.791,
+  "end": 32.954
+ },
+ {
+  "word": "ignited.",
+  "start": 32.994,
+  "end": 33.481
+ },
+ {
+  "word": "Fire",
+  "start": 33.481,
+  "end": 33.693
+ },
+ {
+  "word": "erupted",
+  "start": 33.733,
+  "end": 34.072
+ },
+ {
+  "word": "from",
+  "start": 34.112,
+  "end": 34.324
+ },
+ {
+  "word": "the",
+  "start": 34.364,
+  "end": 34.534
+ },
+ {
+  "word": "streets,",
+  "start": 34.574,
+  "end": 34.956
+ },
+ {
+  "word": "manhole",
+  "start": 34.996,
+  "end": 35.335
+ },
+ {
+  "word": "covers",
+  "start": 35.375,
+  "end": 35.672
+ },
+ {
+  "word": "flew",
+  "start": 35.712,
+  "end": 35.924
+ },
+ {
+  "word": "skyward,",
+  "start": 35.964,
+  "end": 36.346
+ },
+ {
+  "word": "and",
+  "start": 36.386,
+  "end": 36.556
+ },
+ {
+  "word": "twenty",
+  "start": 36.596,
+  "end": 36.892
+ },
+ {
+  "word": "minutes",
+  "start": 36.932,
+  "end": 37.272
+ },
+ {
+  "word": "later",
+  "start": 37.312,
+  "end": 37.566
+ },
+ {
+  "word": "a",
+  "start": 37.606,
+  "end": 37.691
+ },
+ {
+  "word": "second",
+  "start": 37.731,
+  "end": 38.028
+ },
+ {
+  "word": "tank",
+  "start": 38.068,
+  "end": 38.28
+ },
+ {
+  "word": "exploded.",
+  "start": 38.32,
+  "end": 38.744
+ },
+ {
+  "word": "Luckily,",
+  "start": 38.744,
+  "end": 39.097
+ },
+ {
+  "word": "firefighters",
+  "start": 39.137,
+  "end": 39.647
+ },
+ {
+  "word": "converged",
+  "start": 39.687,
+  "end": 40.078
+ },
+ {
+  "word": "from",
+  "start": 40.118,
+  "end": 40.314
+ },
+ {
+  "word": "across",
+  "start": 40.354,
+  "end": 40.629
+ },
+ {
+  "word": "the",
+  "start": 40.669,
+  "end": 40.825
+ },
+ {
+  "word": "city,",
+  "start": 40.865,
+  "end": 41.101
+ },
+ {
+  "word": "and",
+  "start": 41.141,
+  "end": 41.297
+ },
+ {
+  "word": "thousands",
+  "start": 41.337,
+  "end": 41.729
+ },
+ {
+  "word": "were",
+  "start": 41.769,
+  "end": 41.965
+ },
+ {
+  "word": "evacuated.",
+  "start": 42.005,
+  "end": 42.436
+ },
+ {
+  "word": "Unluckily,",
+  "start": 42.436,
+  "end": 42.888
+ },
+ {
+  "word": "one",
+  "start": 42.928,
+  "end": 43.093
+ },
+ {
+  "word": "hundred",
+  "start": 43.133,
+  "end": 43.461
+ },
+ {
+  "word": "and",
+  "start": 43.501,
+  "end": 43.666
+ },
+ {
+  "word": "thirty",
+  "start": 43.706,
+  "end": 43.993
+ },
+ {
+  "word": "people",
+  "start": 44.033,
+  "end": 44.321
+ },
+ {
+  "word": "died,",
+  "start": 44.361,
+  "end": 44.608
+ },
+ {
+  "word": "hundreds",
+  "start": 44.648,
+  "end": 45.017
+ },
+ {
+  "word": "were",
+  "start": 45.057,
+  "end": 45.263
+ },
+ {
+  "word": "injured,",
+  "start": 45.303,
+  "end": 45.673
+ },
+ {
+  "word": "and",
+  "start": 45.713,
+  "end": 45.877
+ },
+ {
+  "word": "seventy-nine",
+  "start": 45.917,
+  "end": 46.451
+ },
+ {
+  "word": "homes",
+  "start": 46.491,
+  "end": 46.738
+ },
+ {
+  "word": "were",
+  "start": 46.778,
+  "end": 46.983
+ },
+ {
+  "word": "destroyed.",
+  "start": 47.023,
+  "end": 47.475
+ },
+ {
+  "word": "Think",
+  "start": 47.475,
+  "end": 47.806
+ },
+ {
+  "word": "of",
+  "start": 47.846,
+  "end": 48.012
+ },
+ {
+  "word": "dry",
+  "start": 48.052,
+  "end": 48.272
+ },
+ {
+  "word": "ice",
+  "start": 48.312,
+  "end": 48.533
+ },
+ {
+  "word": "in",
+  "start": 48.573,
+  "end": 48.738
+ },
+ {
+  "word": "a",
+  "start": 48.778,
+  "end": 48.888
+ },
+ {
+  "word": "sink.",
+  "start": 48.928,
+  "end": 49.259
+ },
+ {
+  "word": "Its",
+  "start": 49.259,
+  "end": 49.444
+ },
+ {
+  "word": "fog",
+  "start": 49.484,
+  "end": 49.669
+ },
+ {
+  "word": "spills",
+  "start": 49.709,
+  "end": 50.033
+ },
+ {
+  "word": "over",
+  "start": 50.073,
+  "end": 50.304
+ },
+ {
+  "word": "the",
+  "start": 50.344,
+  "end": 50.529
+ },
+ {
+  "word": "edge",
+  "start": 50.569,
+  "end": 50.8
+ },
+ {
+  "word": "and",
+  "start": 50.84,
+  "end": 51.025
+ },
+ {
+  "word": "pools",
+  "start": 51.065,
+  "end": 51.343
+ },
+ {
+  "word": "where",
+  "start": 51.383,
+  "end": 51.66
+ },
+ {
+  "word": "you",
+  "start": 51.7,
+  "end": 51.885
+ },
+ {
+  "word": "cannot",
+  "start": 51.925,
+  "end": 52.249
+ },
+ {
+  "word": "see",
+  "start": 52.289,
+  "end": 52.474
+ },
+ {
+  "word": "it.",
+  "start": 52.514,
+  "end": 52.699
+ },
+ {
+  "word": "Investigators",
+  "start": 52.699,
+  "end": 53.278
+ },
+ {
+  "word": "pointed",
+  "start": 53.318,
+  "end": 53.649
+ },
+ {
+  "word": "to",
+  "start": 53.689,
+  "end": 53.813
+ },
+ {
+  "word": "brittle",
+  "start": 53.853,
+  "end": 54.184
+ },
+ {
+  "word": "steel,",
+  "start": 54.224,
+  "end": 54.514
+ },
+ {
+  "word": "tanks",
+  "start": 54.554,
+  "end": 54.802
+ },
+ {
+  "word": "too",
+  "start": 54.842,
+  "end": 55.007
+ },
+ {
+  "word": "close",
+  "start": 55.047,
+  "end": 55.296
+ },
+ {
+  "word": "to",
+  "start": 55.336,
+  "end": 55.46
+ },
+ {
+  "word": "homes,",
+  "start": 55.5,
+  "end": 55.789
+ },
+ {
+  "word": "and",
+  "start": 55.829,
+  "end": 55.995
+ },
+ {
+  "word": "no",
+  "start": 56.035,
+  "end": 56.159
+ },
+ {
+  "word": "adequate",
+  "start": 56.199,
+  "end": 56.571
+ },
+ {
+  "word": "dike",
+  "start": 56.611,
+  "end": 56.818
+ },
+ {
+  "word": "to",
+  "start": 56.858,
+  "end": 56.982
+ },
+ {
+  "word": "hold",
+  "start": 57.022,
+  "end": 57.229
+ },
+ {
+  "word": "a",
+  "start": 57.269,
+  "end": 57.352
+ },
+ {
+  "word": "spill.",
+  "start": 57.392,
+  "end": 57.681
+ },
+ {
+  "word": "So",
+  "start": 57.681,
+  "end": 57.806
+ },
+ {
+  "word": "liquefied",
+  "start": 57.846,
+  "end": 58.261
+ },
+ {
+  "word": "gas",
+  "start": 58.301,
+  "end": 58.467
+ },
+ {
+  "word": "storage",
+  "start": 58.507,
+  "end": 58.839
+ },
+ {
+  "word": "was",
+  "start": 58.879,
+  "end": 59.045
+ },
+ {
+  "word": "rebuilt",
+  "start": 59.085,
+  "end": 59.417
+ },
+ {
+  "word": "around",
+  "start": 59.457,
+  "end": 59.747
+ },
+ {
+  "word": "tougher",
+  "start": 59.787,
+  "end": 60.119
+ },
+ {
+  "word": "steel,",
+  "start": 60.159,
+  "end": 60.45
+ },
+ {
+  "word": "containment",
+  "start": 60.49,
+  "end": 60.988
+ },
+ {
+  "word": "walls,",
+  "start": 61.028,
+  "end": 61.318
+ },
+ {
+  "word": "and",
+  "start": 61.358,
+  "end": 61.524
+ },
+ {
+  "word": "distance",
+  "start": 61.564,
+  "end": 61.937
+ },
+ {
+  "word": "from",
+  "start": 61.977,
+  "end": 62.185
+ },
+ {
+  "word": "neighbourhoods.",
+  "start": 62.225,
+  "end": 62.889
+ },
+ {
+  "word": "It",
+  "start": 62.889,
+  "end": 63.066
+ },
+ {
+  "word": "looked",
+  "start": 63.106,
+  "end": 63.518
+ },
+ {
+  "word": "like",
+  "start": 63.558,
+  "end": 63.852
+ },
+ {
+  "word": "harmless",
+  "start": 63.892,
+  "end": 64.422
+ },
+ {
+  "word": "fog.",
+  "start": 64.462,
+  "end": 64.757
+ },
+ {
+  "word": "Cleveland",
+  "start": 64.757,
+  "end": 65.126
+ },
+ {
+  "word": "learned",
+  "start": 65.166,
+  "end": 65.461
+ },
+ {
+  "word": "cold",
+  "start": 65.501,
+  "end": 65.685
+ },
+ {
+  "word": "gas",
+  "start": 65.725,
+  "end": 65.873
+ },
+ {
+  "word": "flows",
+  "start": 65.913,
+  "end": 66.134
+ },
+ {
+  "word": "like",
+  "start": 66.174,
+  "end": 66.359
+ },
+ {
+  "word": "a",
+  "start": 66.399,
+  "end": 66.473
+ },
+ {
+  "word": "river,",
+  "start": 66.513,
+  "end": 66.771
+ },
+ {
+  "word": "and",
+  "start": 66.811,
+  "end": 66.959
+ },
+ {
+  "word": "a",
+  "start": 66.999,
+  "end": 67.072
+ },
+ {
+  "word": "city",
+  "start": 67.112,
+  "end": 67.297
+ },
+ {
+  "word": "must",
+  "start": 67.337,
+  "end": 67.521
+ },
+ {
+  "word": "plan",
+  "start": 67.561,
+  "end": 67.746
+ },
+ {
+  "word": "for",
+  "start": 67.786,
+  "end": 67.933
+ },
+ {
+  "word": "where",
+  "start": 67.973,
+  "end": 68.195
+ },
+ {
+  "word": "it",
+  "start": 68.235,
+  "end": 68.345
+ },
+ {
+  "word": "will",
+  "start": 68.385,
+  "end": 68.57
+ },
+ {
+  "word": "go.",
+  "start": 68.61,
+  "end": 68.758
+ }
+]
